@@ -26,7 +26,7 @@
   # to a hl.monitor({...}) call; any keys you add (e.g. cm, transform) are passed
   # through. The entry with output = "" is the catch-all for unlisted outputs.
   monitors = [
-    { output = "DP-4"; mode = "1920x1080@144"; position = "0x0"; scale = 1; }
+    { output = "DP-3"; mode = "1920x1080@144"; position = "0x0"; scale = 1; }
     { output = ""; mode = "preferred"; position = "auto"; scale = 1; }
   ];
 

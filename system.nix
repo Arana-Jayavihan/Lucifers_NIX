@@ -114,7 +114,7 @@ in
         ssm-session-manager-plugin
         caido-desktop
         google-chrome
-	#STABLE_USER
+        #STABLE_USER
       ])
 
       ++

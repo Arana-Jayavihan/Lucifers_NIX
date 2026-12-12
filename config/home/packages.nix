@@ -115,6 +115,9 @@ in
     (import ./../scripts/claude.nix {
       inherit pkgs;
     })
+    (import ./../scripts/claude-free.nix {
+      inherit pkgs;
+    })
     (import ./../scripts/launchptenv.nix {
       inherit pkgs;
     })
