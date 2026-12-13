@@ -118,6 +118,9 @@ in
     (import ./../scripts/claude-free.nix {
       inherit pkgs;
     })
+    (import ./../scripts/clipwipe.nix {
+      inherit pkgs;
+    })
     (import ./../scripts/launchptenv.nix {
       inherit pkgs;
     })

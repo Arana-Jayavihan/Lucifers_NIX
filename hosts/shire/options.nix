@@ -14,7 +14,7 @@
   laptop = true;
   ollama = false;
   browser = "firefox-nightly";
-  localHWClock = true;
+  localHWClock = false;
 
   # Monitors (consumed by config/home/hyprland.nix). Each attrset maps directly
   # to a hl.monitor({...}) call; any keys you add (e.g. cm, transform) are passed
@@ -38,5 +38,5 @@
 
   # Host-specific modules to enable: dotted NixOS option paths, each gets
   # `.enable = true` (e.g. "services.tailscale", "programs.steam").
-  enableModules = [ ];
+  enableModules = [ "services.tailscale" ];
 }

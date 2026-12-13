@@ -94,6 +94,10 @@
         (final: _prev: { nodePackages = { sass = final.dart-sass; }; })
         nix-claude-code.overlays.default
         inputs.btledctl.overlays.default
+        # cloudflare-warp: stable 26.05 pins 2026.3.846.0, whose .deb has aged out
+        # of Cloudflare's apt pool (404). Use unstable's newer build, which fetches
+        # from Cloudflare's current versioned download endpoint (verified live).
+        (_final: _prev: { cloudflare-warp = pkgs-unstable.cloudflare-warp; })
       ];
 
       # Build a host configuration by name. Shared options come from ./options.nix;

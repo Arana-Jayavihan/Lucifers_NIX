@@ -337,6 +337,7 @@ with lib; {
           hl.bind(mod .. " + SHIFT + H", hl.dsp.exec_cmd("ptenv")) -- Launch Pentest Env (Firefox Nightly + Burp)
           hl.bind(mod .. " + SHIFT + P", hl.dsp.exec_cmd("btledctl 01:33:FF:FF:FF:FF wheel")) -- Launch LED Wheel
           hl.bind(mod .. " + SHIFT + Q", hl.dsp.exec_cmd([[kill -9 $(ps -eaf | grep firefox-nightly | head -1 | cut -d "r" -f 2 | xargs | cut -d " " -f 1 | xargs)]])) -- Kill Firefox
+          hl.bind(mod .. " + SHIFT + Delete", hl.dsp.exec_cmd("clipwipe"))     -- Wipe Clipboard (passwords/secrets)
           hl.bind(mod .. " + SHIFT + I", hl.dsp.layout("togglesplit"))         -- Toggle Split Direction
           hl.bind(mod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" })) -- Toggle Floating Window
 

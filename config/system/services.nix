@@ -38,6 +38,7 @@ let inherit (opt) laptop; in
   services.tailscale = {
     enable = true;
     openFirewall = true;
+    useRoutingFeatures = "client";
   };
   services.power-profiles-daemon.enable = true;
   services.gnome.gnome-keyring.enable = true;

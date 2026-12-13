@@ -18,6 +18,12 @@
     {
       device = "/dev/disk/by-uuid/125d6635-699f-4e1a-a425-b55f6dfcf0e2";
       fsType = "ext4";
+      # noatime: never write access times. The Nix store never needs atime, and
+      # this permanently prevents a wrong clock (e.g. an RTC stuck in the future)
+      # from stamping store files with a post-2038 atime, which breaks every
+      # 32-bit (i686) build via stat() EOVERFLOW. See also: fix the RTC with
+      # `sudo hwclock --systohc`.
+      options = [ "noatime" ];
     };
 
   fileSystems."/boot" =

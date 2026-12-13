@@ -4,22 +4,22 @@
     slug = "auto-generated";
     author = "Lucifer 🍃";
     palette = {
-      base00 = "#130900";
-      base01 = "#1d1000";
-      base02 = "#281b06";
-      base03 = "#786851";
-      base04 = "#9c8b73";
-      base05 = "#bdab92";
-      base06 = "#d5c3a9";
-      base07 = "#eedbc1";
-      base08 = "#cd9337";
-      base09 = "#ffc573";
-      base0A = "#b27910";
-      base0B = "#edb158";
-      base0C = "#d69b40";
-      base0D = "#f8bb62";
-      base0E = "#bc8221";
-      base0F = "#987139";
+      base00 = "#190404";
+      base01 = "#220b0a";
+      base02 = "#2e1614";
+      base03 = "#80625f";
+      base04 = "#a58581";
+      base05 = "#c6a5a1";
+      base06 = "#dfbcb9";
+      base07 = "#f8d4d1";
+      base08 = "#ff7154";
+      base09 = "#cc657f";
+      base0A = "#917ca3";
+      base0B = "#ffbfb1";
+      base0C = "#ffbcc9";
+      base0D = "#dcc7f0";
+      base0E = "#dd5135";
+      base0F = "#c54d34";
     };
   };
 }

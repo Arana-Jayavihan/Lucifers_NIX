@@ -114,6 +114,10 @@ in
         ssm-session-manager-plugin
         caido-desktop
         google-chrome
+        # codex: use the stable 26.05 build (0.146.0) — it is cached, whereas
+        # unstable's 0.167.0 is uncached and currently fails to build from source
+        # (aws-lc-sys). openai/codex's own flake can't build either (stale rust).
+        codex
         #STABLE_USER
       ])
 
@@ -153,7 +157,7 @@ in
         jq
         tmux
         ungoogled-chromium
-        #USER_PKG	
+        #USER_PKG
       ]);
     };
   };
