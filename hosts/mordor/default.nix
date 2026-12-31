@@ -142,7 +142,7 @@
     };
   };
 
-  services.dnscrypt-proxy2 = {
+  services.dnscrypt-proxy = {
     enable = false;
     configFile = "/services/dnscrypt/dnscrypt.toml";
   };

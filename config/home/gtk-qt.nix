@@ -7,6 +7,7 @@ in
 {
   # Configure Cursor Theme
   home.pointerCursor = {
+    enable = true;
     gtk.enable = true;
     x11.enable = true;
     package = pkgs.bibata-cursors;
@@ -43,7 +44,7 @@ in
   # Theme QT -> GTK
   qt = {
     enable = true;
-    platformTheme.name = "gtk";
+    platformTheme.name = "gtk3";
     style = {
       name = "adwaita-dark";
       package = pkgs.adwaita-qt6;

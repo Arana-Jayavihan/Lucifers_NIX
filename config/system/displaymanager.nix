@@ -50,6 +50,6 @@ let inherit (opt) theKBDVariant theKBDLayout theSecondKBDLayout gnome; in
       sugar.sddm-sugar-dark # Name: sugar-dark
       tokyo-night # Name: tokyo-night-sddm
       sddm-adaptive-theme # Name sddm-adaptive-theme
-      pkgs.libsForQt5.qt5.qtgraphicaleffects
+      pkgs.qt5.qtgraphicaleffects
     ];
 }

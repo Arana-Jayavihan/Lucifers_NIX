@@ -51,9 +51,12 @@ let inherit (opt) laptop; in
     audio.enable = true;
     pulse.enable = true;
     socketActivation = true;
-    jack.enable = true;
+    # No `jack.enable`: on 26.11 it is deprecated because it exports PipeWire's
+    # JACK libs to every process via a global LD_LIBRARY_PATH. Instead ship the
+    # `pw-jack` wrapper and run JACK-only apps through it: `pw-jack <app>`.
     wireplumber.enable = true;
   };
+  environment.systemPackages = [ config.services.pipewire.package.jack ];
   services.resolved = {
     enable = false;
     settings.Resolve = {

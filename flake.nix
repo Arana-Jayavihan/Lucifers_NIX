@@ -14,19 +14,19 @@
 
   inputs = {
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nix-colors.url = "github:misterio77/nix-colors";
     ags.url = "github:/Aylur/ags/v1";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     hyprland = {
       type = "git";
       url = "https://github.com/hyprwm/Hyprland";
       submodules = true;
-      rev = "a0136d8c04687bb36eb8a28eb9d1ff92aea99704"; # v0.55.4
+      rev = "11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947"; # v0.57.2
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixvim = {

@@ -109,13 +109,13 @@ in
         gdk
         litemdview
         burpsuite
-        awscli
+        awscli2
         morph
         ssm-session-manager-plugin
         caido-desktop
         google-chrome
-        # codex: use the stable 26.05 build (0.146.0) — it is cached, whereas
-        # unstable's 0.167.0 is uncached and currently fails to build from source
+        # codex: use the stable build (0.171.0 on 26.11) — it is cached, whereas
+        # unstable's builds have been uncached and failed to build from source
         # (aws-lc-sys). openai/codex's own flake can't build either (stale rust).
         codex
         #STABLE_USER

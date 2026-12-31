@@ -11,8 +11,11 @@
 
   boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usbhid" ];
   boot.initrd.kernelModules = [ ];
-  boot.kernelModules = [ "kvm-amd" ];
-  boot.extraModulePackages = [ ];
+  boot.kernelModules = [ "kvm-amd" "nct6687" ];
+  # MSI B650M GAMING WIFI (MS-7E30): its NCT6687D fan/sensor chip isn't handled by
+  # the in-kernel nct6775 driver. This out-of-tree driver exposes the motherboard
+  # fan headers so CoolerControl (programs.coolercontrol) can read and control them.
+  boot.extraModulePackages = [ config.boot.kernelPackages.nct6687d ];
 
   fileSystems."/" =
     {

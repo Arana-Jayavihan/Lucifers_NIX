@@ -47,7 +47,7 @@ in
     configDir = ./config/home/files/ags;
     extraPackages = with pkgs; [
       bun
-      gtksourceview
+      gtksourceview3
       webkitgtk_6_0
       accountsservice
     ];
