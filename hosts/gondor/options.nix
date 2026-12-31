@@ -19,6 +19,7 @@
   # Per-host feature flags
   laptop = false;
   ollama = true;
+  wine = true; # Wine, winetricks and Lutris
   browser = "firefox-nightly";
   localHWClock = false;
 

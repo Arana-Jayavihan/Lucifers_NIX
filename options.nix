@@ -9,7 +9,7 @@ let
 in
 {
   # NOTE: Host-specific options (hostname, cpuType, gpuType, bus-ids, theKernel,
-  # gnome, ollama, browser, localHWClock, monitors, workspaceMonitors,
+  # gnome, ollama, wine, browser, localHWClock, monitors, workspaceMonitors,
   # systemPackages, userPackages, enableModules) live in hosts/<host>/options.nix
   # and are merged on top of these shared defaults by the flake (delivered as `opt`).
 

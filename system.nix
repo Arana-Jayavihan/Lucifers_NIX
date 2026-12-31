@@ -1,4 +1,4 @@
-{ config, pkgs, inputs, username, hostname, pkgs-unstable, opt, ... }:
+{ config, lib, pkgs, inputs, username, hostname, pkgs-unstable, opt, ... }:
 
 let
   inherit (opt)
@@ -95,17 +95,11 @@ in
         openvpn
         zip
         mangohud
-        lutris
         protonup-qt
-        wine64
-        wineWow64Packages.waylandFull
-        winetricks
-        wineWow64Packages.stable
         tcptraceroute
         hyprpicker
         dbgate
         android-studio
-        zed-editor
         gdk
         litemdview
         burpsuite
@@ -119,6 +113,17 @@ in
         # (aws-lc-sys). openai/codex's own flake can't build either (stale rust).
         codex
         #STABLE_USER
+      ])
+
+      ++
+
+      # Wine/Lutris: per-host, toggled by `wine` in hosts/<host>/options.nix.
+      lib.optionals opt.wine (with pkgs; [
+        lutris
+        wine64
+        wineWow64Packages.waylandFull
+        winetricks
+        wineWow64Packages.stable
       ])
 
       ++
@@ -151,7 +156,6 @@ in
         libguestfs
         wev
         postgresql_17
-        vscode
         prisma
         screen
         jq

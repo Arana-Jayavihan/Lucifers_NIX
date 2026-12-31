@@ -45,7 +45,6 @@ lib.mkIf (theShell == "bash") {
       ciao = "killall5 -9 && shutdown -h now";
       wshow = "waydroid show-full-ui";
       mitvpn = "sudo openfortivpn --config /etc/openfortivpn/config";
-      code = "flatpak run com.visualstudio.code";
       reboot = "killall5 -9 && shutdown -r now";
       config = "cd ~/Lucifers_NIX/";
       lock = "swaylock --config ~/.config/swaylock/config";
