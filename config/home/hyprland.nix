@@ -236,8 +236,9 @@ with lib; {
               -- Make a preselect direction persist instead of applying only to
               -- the next window opened.
               permanent_direction_override = false,
-              -- Scale of windows on the special workspace (mod + SPACE).
-              special_scale_factor = 1.0,
+              -- (special_scale_factor removed: deprecated in 0.57 and was 1.0,
+              -- the default. To shrink the special workspace (mod + SPACE) now,
+              -- use a workspace rule on "special:special", e.g. gaps_out.)
               -- Auto-split width multiplier. Worth raising above 1 only on
               -- ultrawides, where W > H survives several splits; both hosts
               -- are 16:9, so leave it neutral.
