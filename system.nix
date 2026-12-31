@@ -1,4 +1,4 @@
-{ config, pkgs, username, hostname, pkgs-unstable, opt, ... }:
+{ config, pkgs, inputs, username, hostname, pkgs-unstable, opt, ... }:
 
 let
   inherit (opt)
@@ -158,7 +158,14 @@ in
         tmux
         ungoogled-chromium
         #USER_PKG
-      ]);
+      ])
+
+      ++
+
+      [
+        # From flake inputs (not nixpkgs): rscode, VS Code rebuilt in Rust.
+        inputs.rscode.packages.${pkgs.stdenv.hostPlatform.system}.default
+      ];
     };
   };
 

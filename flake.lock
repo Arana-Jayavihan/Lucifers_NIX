@@ -835,8 +835,29 @@
         "nixpkgs": "nixpkgs_3",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nixvim": "nixvim",
+        "rscode": "rscode",
         "sops-nix": "sops-nix",
         "spicetify-nix": "spicetify-nix"
+      }
+    },
+    "rscode": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797889277,
+        "narHash": "sha256-1M5p2LVN+tRD9CqIWvXH6sV7Ig0ol+dV5ixzQUUbGIk=",
+        "owner": "rokartur",
+        "repo": "rscode",
+        "rev": "96107f5a18e43140714fda9aa93fc79d430db353",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rokartur",
+        "repo": "rscode",
+        "type": "github"
       }
     },
     "sops-nix": {

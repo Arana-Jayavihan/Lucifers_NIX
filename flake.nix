@@ -42,6 +42,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-claude-code.url = "github:ryoppippi/nix-claude-code";
+    # rscode: "VS Code, rebuilt in Rust". Its flake repackages the prebuilt GitHub
+    # release tarball (fetchurl + autoPatchelfHook), so there is no compile step.
+    rscode = {
+      url = "github:rokartur/rscode";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     androcontrol = {
       url = "github:Arana-Jayavihan/AndroControl";
       inputs.nixpkgs.follows = "nixpkgs";

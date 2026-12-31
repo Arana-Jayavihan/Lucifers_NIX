@@ -4,3 +4,4 @@ result-*
 *.html
 *.txt
 *.zip
+.claude/settings.local.json
