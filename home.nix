@@ -84,6 +84,12 @@ in
   };
 
   dconf.settings = {
+    # Global dark-mode preference, served to apps via the XDG settings portal
+    # (org.freedesktop.appearance color-scheme). Firefox's "System theme — auto"
+    # and libadwaita apps follow this, not the GTK theme or prefer-dark-theme.
+    "org/gnome/desktop/interface" = {
+      color-scheme = "prefer-dark";
+    };
     "org/virt-manager/virt-manager/connections" = {
       autoconnect = [ "qemu:///system" ];
       uris = [ "qemu:///system" ];

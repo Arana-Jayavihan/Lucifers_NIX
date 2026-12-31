@@ -26,13 +26,20 @@
   # Monitors (consumed by config/home/hyprland.nix). Each attrset maps directly
   # to a hl.monitor({...}) call; any keys you add (e.g. cm, transform) are passed
   # through. The entry with output = "" is the catch-all for unlisted outputs.
+  #
+  # Match the monitor by description ("desc:<make> <model> <serial>", see
+  # `hyprctl monitors`), not by connector name. The kernel numbers DP connectors
+  # across BOTH GPUs (Radeon iGPU + RTX 5070) in driver probe order, so this
+  # monitor flips between DP-3 and DP-6 across builds/boots; a name-based rule
+  # then misses and the catch-all drops it to 60 Hz. `desc:` is a prefix match.
   monitors = [
-    { output = "DP-3"; mode = "1920x1080@144"; position = "0x0"; scale = 1; }
+    { output = "desc:ViewSonic Corporation VX2779 Series XZK245000587"; mode = "1920x1080@144"; position = "0x0"; scale = 1; }
     { output = ""; mode = "preferred"; position = "auto"; scale = 1; }
   ];
 
   # Which workspaces are bound to which monitor (hl.workspace_rule).
-  # Single-monitor host: nothing to route, everything lands on DP-4.
+  # Single-monitor host: nothing to route. If you add one, key it by
+  # "desc:..." as above rather than "DP-n".
   workspaceMonitors = { };
 
   # Host-specific packages: lists of nixpkgs attribute paths (dotted paths such

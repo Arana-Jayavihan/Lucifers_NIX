@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1782325411,
-        "narHash": "sha256-d3ff3FzGRYaHMfhMg1pxAIFcXl+38AsIQ8NHApBlqlo=",
+        "lastModified": 1798732887,
+        "narHash": "sha256-sXujzm2de+HHg6sMrwiw5ftif79NPovSJMWSAK8Wr08=",
         "owner": "Arana-Jayavihan",
         "repo": "AndroControl",
-        "rev": "0b8f53afb70cbaeb89ce631dc244f239e7315f8e",
+        "rev": "1371d926a5fdf531b8598819e994cc3da9374a5a",
         "type": "github"
       },
       "original": {
